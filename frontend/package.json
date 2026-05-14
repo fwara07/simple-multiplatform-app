@@ -31,11 +31,11 @@
     "preview": "vite preview",
     "lint": "eslint src --ext ts,tsx",
     "typecheck": "tsc --noEmit",
-    "electron:dev": "ELECTRON=1 vite",
-    "electron:build": "ELECTRON=1 vite build && electron-builder",
-    "electron:build:mac": "ELECTRON=1 vite build && electron-builder --mac",
-    "electron:build:win": "ELECTRON=1 vite build && electron-builder --win",
-    "electron:build:all": "ELECTRON=1 vite build && electron-builder -mw"
+    "electron:dev": "cross-env ELECTRON=1 vite",
+    "electron:build": "cross-env ELECTRON=1 vite build && electron-builder",
+    "electron:build:mac": "cross-env ELECTRON=1 vite build && electron-builder --mac",
+    "electron:build:win": "cross-env ELECTRON=1 vite build && electron-builder --win",
+    "electron:build:all": "cross-env ELECTRON=1 vite build && electron-builder -mw"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -61,6 +61,7 @@
     "@types/web-push": "^3.6.4",
     "@vitejs/plugin-react": "^6.0.1",
     "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
     "electron": "^42.0.1",
     "electron-builder": "^26.8.1",
     "eslint": "^10.3.0",
